@@ -46,3 +46,5 @@ Akhila Reddy Mutyala
 
 GitHub Repository:
 https://github.com/akhilareddymutyala14/Olist-Ecommerce-Data-Analysis
+<img width="569" height="319" alt="Screenshot 2026-12-16 225039" src="https://github.com/user-attachments/assets/f550c351-b21a-4b94-88e2-dc100e443da8" />
+
