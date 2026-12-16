@@ -1,0 +1,26 @@
+# E-Commerce Business Analysis
+
+## Project Overview
+This project analyzes an e-commerce business using the Olist Brazilian E-Commerce dataset.
+
+Project Objective
+- Analyze order performance.
+- Understand customer purchasing behavior.
+- Evaluate payment methods.
+- Identify top-performing product categories.
+- Analyze delivery performance.
+
+Tools Used
+- MySQL Workbench
+- Microsoft Excel
+- SQL
+
+Dataset
+Olist Brazilian E-Commerce Public Dataset.
+
+Project Deliverables
+- SQL Analysis
+- Data Cleaning
+- Excel Pivot Analysis
+- Interactive Dashboard
+- Business Insights and Recommendations

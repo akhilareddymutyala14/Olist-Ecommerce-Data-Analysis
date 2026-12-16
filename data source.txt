@@ -1,0 +1,16 @@
+* Dataset Source
+
+Project:E-Commerce Business Performance & Strategic Decision Intelligence System
+
+Dataset Name:Brazilian E-Commerce Public Dataset by Olist
+
+Source: Kaggle
+
+Dataset Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+Description:This dataset contains approximately 100,000 e-commerce orders from Brazil between 2016 and 2018.
+
+Purpose:To analyze sales performance, customer behavior, order status, delivery performance, and business operations.
+
+Tools:MySQL, Excel, Power BI.
+

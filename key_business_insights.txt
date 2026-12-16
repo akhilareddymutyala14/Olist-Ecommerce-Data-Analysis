@@ -1,0 +1,23 @@
+# E-Commerce Business – Key Insights
+
+1. Order Status Analysis
+Delivered orders represent the largest category among all order statuses.
+
+2. Monthly Order Analysis
+Monthly order trends help identify changes in customer demand over time.
+
+3. Delivery Performance
+Average delivery time helps evaluate logistics and shipping performance.
+
+ 4. Payment Analysis
+Payment method analysis helps understand customer payment preferences and transaction values.
+
+5. Product Category Analysis
+Category-wise sales and revenue analysis helps identify high-performing product categories.
+
+Business Recommendations
+- Improve delivery and logistics operations.
+- Monitor monthly order trends.
+- Understand customer payment preferences.
+- Focus on high-revenue product categories.
+- Monitor canceled and unavailable orders.

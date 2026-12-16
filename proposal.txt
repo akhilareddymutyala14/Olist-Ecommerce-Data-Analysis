@@ -1,0 +1,35 @@
+PROJECT PROPOSAL
+
+ 1. Project Title
+E-Commerce Business Performance & Strategic Decision Intelligence System
+
+2. Introduction
+This project focuses on analyzing Brazilian e-commerce data to understand business performance, customer behavior and operational efficiency.
+
+ 3. Scope of the Project
+The analysis will cover:
+- Order status analysis
+- Monthly order trends
+- Revenue analysis
+- Customer analysis
+- Delivery performance
+- Business recommendations
+
+ 4. Tools and Technologies
+- MySQL: Data querying and analysis
+- Microsoft Excel: Data inspection and cleaning
+- Power BI: Dashboard development
+
+ 5. Dataset
+Brazilian E-Commerce Public Dataset by Olist (Kaggle).
+
+ 6. Deliverables
+- Business analysis documentation
+- SQL analysis
+- Data quality report
+- Interactive Power BI dashboard
+- Business insights and recommendations
+- Final presentation
+
+ 7. Project Goal
+To transform raw e-commerce data into meaningful business insights that support better management decisions.

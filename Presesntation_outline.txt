@@ -1,0 +1,37 @@
+E-Commerce Business Analysis Project Presentation Outline
+
+Slide 1: Title
+E-Commerce Business Analysis
+
+Slide 2: Project Introduction
+Overview of the Olist Brazilian E-Commerce dataset.
+
+Slide 3: Project Objectives
+- Analyze business performance.
+- Understand customer behavior.
+- Evaluate payment methods.
+- Analyze product categories.
+- Study delivery performance.
+
+Slide 4: Tools and Technologies
+- MySQL Workbench
+- Microsoft Excel
+- SQL
+
+Slide 5: Data Cleaning
+Missing values and invalid zero values were handled.
+
+Slide 6: SQL Analysis
+Order, customer, payment, delivery and product analysis.
+
+Slide 7: Excel Dashboard
+KPIs, Pivot Tables and charts.
+
+Slide 8: Key Business Insights
+Important findings from the analysis.
+
+Slide 9: Recommendations
+Suggestions to improve business performance.
+
+Slide 10: Conclusion
+Summary of the project and its outcomes.

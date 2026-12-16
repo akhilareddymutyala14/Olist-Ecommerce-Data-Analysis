@@ -1,0 +1,31 @@
+DATA DICTIONARY
+E-Commerce Business Analysis
+
+TABLE NAME: Orders
+
+1. order_id
+   Meaning: Unique ID for each order.
+
+2. customer_id
+   Meaning: Unique ID for each customer.
+
+3. order_status
+   Meaning: Current status of the order.
+
+4. order_purchase_timestamp
+   Meaning: Date and time when the customer placed the order.
+
+5. order_approved_at
+   Meaning: Date and time when the payment was approved.
+
+6. order_delivered_carrier_date
+   Meaning: Date when the order was handed over to the delivery carrier.
+
+7. order_delivered_customer_date
+   Meaning: Date when the customer received the order.
+
+8. order_estimated_delivery_date
+   Meaning: Expected delivery date.
+
+BUSINESS PURPOSE:
+To analyze order trends, order status, delivery performance and business operations.

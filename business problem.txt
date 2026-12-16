@@ -1,0 +1,22 @@
+BUSINESS PROBLEM
+
+Project Title-
+E-Commerce Business Performance & Strategic Decision Intelligence System
+
+Problem Statement-
+E-commerce businesses handle thousands of customer orders. However, they may face challenges such as order cancellations, delivery delays, poor customer satisfaction and operational inefficiencies.
+
+Without proper analysis, management may find it difficult to identify these problems and make effective business decisions.
+
+Proposed Solution-
+This project analyzes e-commerce order data using SQL, Excel and Power BI to identify business problems, understand performance trends and provide data-driven recommendations.
+
+Business Objectives
+1. Analyze order status and order trends.
+2. Identify delivery delays.
+3. Understand customer purchasing behavior.
+4. Evaluate business performance.
+5. Provide recommendations to improve operations.
+
+Expected Outcome
+A business analysis report and interactive dashboard that help management make informed decisions.
